@@ -199,7 +199,7 @@
   const portalStages = [
     { heading: 'This way to the left side', sub: 'IBIZA · 2031 · PLAYFUL DEFIANCE' },
     { heading: 'Your wrong foot becomes the right fit', sub: 'INVERTED ASYMMETRICAL LACING' },
-    { heading: 'Enter the 3D Chamber', sub: 'NEW BALANCE OFFBEAT · IBIZA 2031' }
+    { heading: 'Oddinary', sub: 'TURNING THE OVERLOOKED INTO ICONIC' }
   ];
 
   function updatePortalScroll() {
