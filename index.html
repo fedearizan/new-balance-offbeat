@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>New Balance OFFBEAT — The Extraordinary Has a Left Side | Ibiza 2031</title>
+  <meta name="description" content="New Balance OFFBEAT (Ibiza 2031). Scroll-driven 3D particle experience and interactive volumetric footwear showcase engineered for left-handed runners.">
+  <meta name="theme-color" content="#030305">
+  <link rel="preload" as="image" href="./offbeat_cutout_profile.png" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Persistent Scroll-Driven 3D Particle Tunnel Canvas (ennisz.com inspired) -->
+  <canvas id="tunnel-canvas" class="tunnel-canvas" aria-hidden="true"></canvas>
+
+  <!-- New Balance Utility Bar -->
+  <div class="nb-utility" role="banner">
+    <div class="container nb-utility-inner">
+      <div class="nb-brand-lockup">
+        <span class="nb-mark" aria-hidden="true">NB</span>
+        <span>NEW BALANCE · CONCEPT LAB</span>
+      </div>
+      <div class="nb-utility-meta">
+        <span>IBIZA · 2031</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>LIMITED FIRST DROP · 1,906 PAIRS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Frosted New Balance Product Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="product-wordmark" aria-label="New Balance OFFBEAT home">
+        <span class="wordmark-nb">NB</span>
+        <span class="wordmark-name">OFFBEAT</span>
+        <span class="wordmark-tag">2031</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#portal">Portal</a>
+        <a href="#left-tech">Left-Hand Tech</a>
+        <a href="#bento-craft">Craft</a>
+        <a href="#film-reel">Film</a>
+        <a href="#ibiza-scene">Ibiza 2031</a>
+        <a href="#specs">Specs</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="header-price" aria-label="Price 240 euros">€240</span>
+        <button type="button" class="btn btn-primary btn-sm" data-open-reserve>
+          Reserve Drop
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#portal" data-close-menu>3D Portal</a>
+        <a href="#left-tech" data-close-menu>Left-Hand Tech</a>
+        <a href="#bento-craft" data-close-menu>Pop-Art Craft</a>
+        <a href="#film-reel" data-close-menu>Campaign Film</a>
+        <a href="#ibiza-scene" data-close-menu>Ibiza 2031</a>
+        <a href="#specs" data-close-menu>Technical Specs</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-primary btn-full" data-open-reserve data-close-menu>
+          Reserve OFFBEAT — €240
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 01. SPATIAL HERO (Floating 3D Shoe + 5-Second Test over Live Particle Field) -->
+    <section class="hero-spatial" id="top" aria-labelledby="hero-title">
+      <div class="container hero-spatial-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-accent">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            NEW BALANCE · EXPRESSIVE RUNNER 2031
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="hero-kicker">OFFBEAT</span>
+            The extraordinary<br>has a <span class="text-highlight">left side.</span>
+          </h1>
+          <p class="hero-lead">
+            An inverted, asymmetrical lacing system engineered for left-handed runners.
+            Stop adapting to a right-handed world—<strong>your wrong foot becomes the right fit.</strong>
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg" data-open-reserve>
+              Reserve Your Pair — €240
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Volumetric Hero Shoe (No Box, Pure 3D Depth) -->
+        <div class="hero-float-stage" id="hero-float-stage" aria-label="Floating 3D New Balance OFFBEAT shoe">
+          <div class="hero-orbit-ring ring-1" aria-hidden="true"></div>
+          <div class="hero-orbit-ring ring-2" aria-hidden="true"></div>
+          <div class="volumetric-shoe" id="hero-volumetric-shoe">
+            <img src="./offbeat_cutout_profile.png" alt="" class="shoe-depth-layer layer-back-3" aria-hidden="true">
+            <img src="./offbeat_cutout_profile.png" alt="" class="shoe-depth-layer layer-back-2" aria-hidden="true">
+            <img src="./offbeat_cutout_profile.png" alt="" class="shoe-depth-layer layer-back-1" aria-hidden="true">
+            <img
+              src="./offbeat_cutout_profile.png"
+              alt="New Balance OFFBEAT conceptual running shoe floating in 3D space"
+              class="shoe-depth-front"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+          <div class="floating-floor-glow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>SCROLL TO FLY THROUGH</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- 02. ENNISZ-INSPIRED SCROLL-DRIVEN 3D PARTICLE PORTAL -->
+    <section class="portal-section" id="portal" aria-label="Scroll-driven 3D tunnel portal">
+      <div class="portal-sticky">
+        <div class="portal-center-copy" id="portal-copy">
+          <p class="portal-eyebrow">NEW BALANCE · IBIZA</p>
+          <h2 class="portal-heading" id="portal-heading">This way to the left side</h2>
+          <p class="portal-years" id="portal-sub">2031 · PLAYFUL DEFIANCE</p>
+        </div>
+
+        <div class="portal-corner-meta">
+          <span id="portal-depth-readout">DEPTH 000%</span>
+          <span>SARCASTIC × POP ART × EPIC × FUNK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. INTERACTIVE FLOATING 3D VOLUMETRIC SHOE MODEL -->
+    <section class="lab-3d-spatial" id="lab-3d" aria-labelledby="lab-title">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-accent">LIVE 3D VOLUMETRIC VIEWER</p>
+            <h2 id="lab-title" class="section-title">Move your cursor.<br>Orbit the silhouette in 3D.</h2>
+          </div>
+          <p class="section-sub">
+            Move your mouse freely across the dark chamber—or drag on mobile—to automatically rotate and tilt the floating 3D shoe across its sculpted angles.
+          </p>
+        </div>
+
+        <div class="lab-hud-bar reveal">
+          <div class="viewer-mode-pills" role="tablist" aria-label="3D shoe camera angles">
+            <button type="button" class="angle-pill" role="tab" aria-selected="false" data-angle="0">
+              <span>01</span> Gold Heel 3/4
+            </button>
+            <button type="button" class="angle-pill is-active" role="tab" aria-selected="true" data-angle="1">
+              <span>02</span> Exterior Profile
+            </button>
+            <button type="button" class="angle-pill" role="tab" aria-selected="false" data-angle="2">
+              <span>03</span> Overhead Asymmetry
+            </button>
+          </div>
+
+          <div class="viewer-controls">
+            <button type="button" class="btn-icon" id="reset-3d-btn">Reset Axis</button>
+          </div>
+        </div>
+
+        <!-- Pure Floating 3D Chamber (No Box Card Around Shoe!) -->
+        <div class="chamber-3d" id="chamber-3d" tabindex="0" aria-label="Interactive floating 3D shoe chamber. Move mouse or drag to rotate in 3D.">
+          <canvas id="halo-canvas" class="halo-canvas" aria-hidden="true"></canvas>
+
+          <div class="chamber-rig" id="chamber-rig">
+            <!-- Angle 0: Heel Armor 3/4 Cutout -->
+            <div class="shoe-model-angle" data-model-angle="0">
+              <img src="./offbeat_cutout_heel.png" alt="" class="depth-slice s4" aria-hidden="true">
+              <img src="./offbeat_cutout_heel.png" alt="" class="depth-slice s3" aria-hidden="true">
+              <img src="./offbeat_cutout_heel.png" alt="" class="depth-slice s2" aria-hidden="true">
+              <img src="./offbeat_cutout_heel.png" alt="" class="depth-slice s1" aria-hidden="true">
+              <img src="./offbeat_cutout_heel.png" alt="New Balance OFFBEAT 3D Heel Armor view" class="depth-front" loading="lazy">
+            </div>
+
+            <!-- Angle 1: Exterior Profile Cutout (Default Center) -->
+            <div class="shoe-model-angle is-active" data-model-angle="1">
+              <img src="./offbeat_cutout_profile.png" alt="" class="depth-slice s4" aria-hidden="true">
+              <img src="./offbeat_cutout_profile.png" alt="" class="depth-slice s3" aria-hidden="true">
+              <img src="./offbeat_cutout_profile.png" alt="" class="depth-slice s2" aria-hidden="true">
+              <img src="./offbeat_cutout_profile.png" alt="" class="depth-slice s1" aria-hidden="true">
+              <img src="./offbeat_cutout_profile.png" alt="New Balance OFFBEAT 3D Exterior Profile view" class="depth-front">
+
+              <!-- Floating 3D Hotspots on Profile -->
+              <div class="hotspots-3d" id="hotspots-3d">
+                <button type="button" class="hotspot is-active" style="left: 40%; top: 39%;" data-hotspot="lacing" aria-label="Inspect inverted left-handed lacing">
+                  <span class="hotspot-ping" aria-hidden="true"></span>
+                  <span class="hotspot-num">1</span>
+                </button>
+                <button type="button" class="hotspot" style="left: 49%; top: 53%;" data-hotspot="upper" aria-label="Inspect Pop-Art N and ribbed mesh upper">
+                  <span class="hotspot-ping" aria-hidden="true"></span>
+                  <span class="hotspot-num">2</span>
+                </button>
+                <button type="button" class="hotspot" style="left: 22%; top: 58%;" data-hotspot="heel" aria-label="Inspect faceted gold-chrome heel armor">
+                  <span class="hotspot-ping" aria-hidden="true"></span>
+                  <span class="hotspot-num">3</span>
+                </button>
+                <button type="button" class="hotspot" style="left: 39%; top: 75%;" data-hotspot="midsole" aria-label="Inspect disco-mirror midsole and coastal outsole">
+                  <span class="hotspot-ping" aria-hidden="true"></span>
+                  <span class="hotspot-num">4</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Angle 2: Overhead Asymmetry Cutout -->
+            <div class="shoe-model-angle" data-model-angle="2">
+              <img src="./offbeat_cutout_overhead.png" alt="" class="depth-slice s4" aria-hidden="true">
+              <img src="./offbeat_cutout_overhead.png" alt="" class="depth-slice s3" aria-hidden="true">
+              <img src="./offbeat_cutout_overhead.png" alt="" class="depth-slice s2" aria-hidden="true">
+              <img src="./offbeat_cutout_overhead.png" alt="" class="depth-slice s1" aria-hidden="true">
+              <img src="./offbeat_cutout_overhead.png" alt="New Balance OFFBEAT 3D Overhead Asymmetry view" class="depth-front" loading="lazy">
+            </div>
+          </div>
+
+          <div class="chamber-shadow" id="chamber-shadow" aria-hidden="true"></div>
+
+          <div class="viewer-hud-bottom">
+            <div class="hud-telemetry">
+              <span class="hud-label">3D AXIS</span>
+              <code id="hud-coords">X: +00.0° · Y: +00.0°</code>
+            </div>
+            <div class="hud-hint">
+              <span class="hint-desktop">Move mouse to tilt in 3D · Click tabs above to switch angles</span>
+              <span class="hint-mobile">Drag to tilt in 3D · Tap tabs above to switch angles</span>
+            </div>
+            <div class="hud-angle-badge" id="hud-angle-label">0° · EXTERIOR PROFILE</div>
+          </div>
+        </div>
+
+        <!-- New Balance Swiss-Grid Hotspot Readout -->
+        <div class="hotspot-readout reveal" id="hotspot-readout" aria-live="polite">
+          <div class="readout-tag" id="readout-tag">01 / LACING &amp; FIT · HERO BENEFIT</div>
+          <div class="readout-body">
+            <h3 id="readout-title">Inverted Left-Lateral Quick-Clasp</h3>
+            <p id="readout-desc">Diagonal lace routing sweeps naturally toward the left hand, terminating in a brushed gold-chrome locking clasp and crimson OFFBEAT webbing tab for effortless one-hand tensioning.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-open-reserve>
+            Reserve €240 →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. FEATURE SPOTLIGHT (New Balance Crisp Editorial Surface) -->
+    <section class="section-light feature-spotlight" id="left-tech" aria-labelledby="feature-title">
+      <div class="container">
+        <div class="feature-layout">
+          <div class="feature-media reveal">
+            <figure class="editorial-frame">
+              <img
+                src="./offbeat_detail_01_lacing_macro.jpg"
+                alt="Close-up of a runner's left hand pulling the crimson OFFBEAT strap and brushed gold-chrome clasp"
+                loading="lazy"
+                decoding="async"
+              >
+              <figcaption>
+                <span>01 / LEFT-HAND ERGONOMICS</span>
+                <span>ONE-PULL LATERAL LOCK</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="feature-content reveal">
+            <p class="eyebrow eyebrow-red">THE BENEFIT · ODDINARY ENGINEERING</p>
+            <h2 id="feature-title" class="section-title">
+              Your wrong foot becomes the right fit.
+            </h2>
+            <p class="lead-copy">
+              Every conventional running shoe is built on a right-handed bias—forcing left-handed runners into awkward cross-body pulls and twisted knots.
+              <strong>OFFBEAT flips the script.</strong>
+            </p>
+            <p class="body-copy">
+              Our inverted, asymmetrical lacing architecture reroutes tension diagonally across the ribbed mesh instep straight into a repositioned <strong>brushed gold-chrome quick-clasp</strong> and crimson <code>OFFBEAT</code> pull strap on the outer lateral edge. One intuitive pull. Locked in seconds. Zero compromise.
+            </p>
+
+            <div class="compare-box" aria-label="Lacing system comparison">
+              <div class="compare-tabs" role="tablist">
+                <button type="button" class="compare-tab is-active" role="tab" aria-selected="true" data-compare="offbeat">
+                  OFFBEAT Left-Side
+                </button>
+                <button type="button" class="compare-tab" role="tab" aria-selected="false" data-compare="standard">
+                  Right-Handed World
+                </button>
+              </div>
+              <div class="compare-panel" id="compare-panel">
+                <div class="compare-metric">
+                  <strong>1.4 sec</strong>
+                  <span>Single-hand lock time</span>
+                </div>
+                <p>Lateral quick-clasp aligns directly with the left hand's natural pull arc—effortless before sunrise sprints or after-hours walks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. NEW BALANCE × APPLE BENTO CRAFT GRID -->
+    <section class="section-stone bento-section" id="bento-craft" aria-labelledby="bento-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">SARCASTIC × POP ART × EPIC × FUNK</p>
+          <h2 id="bento-title" class="section-title">Turning the overlooked<br>into the iconic.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-large reveal">
+            <img
+              src="./offbeat_detail_02_heel_midsole_macro.jpg"
+              alt="Macro close-up of the faceted gold-chrome heel counter, crimson pull loop, and faceted silver disco-mirror midsole insert"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="bento-overlay">
+              <span class="bento-eyebrow">EPIC × IBIZA</span>
+              <h3>Faceted Gold-Chrome Heel Armor</h3>
+              <p>Sculpted metallic geometry inspired by heroic armor and Balearic disco-ball reflections, paired with a faceted silver midsole stabilizer.</p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-stat reveal">
+            <span class="bento-eyebrow">PLAYFUL DEFIANCE</span>
+            <div class="stat-giant">10%</div>
+            <h3>of runners are left-handed.</h3>
+            <p>100% of this shoe refuses to make them adapt. Bold Pop-Art magenta, acid yellow, and emerald accents engineered to be impossible to ignore.</p>
+          </article>
+
+          <article class="bento-card bento-wide reveal">
+            <img
+              src="./offbeat_detail_03_overhead_asymmetry.jpg"
+              alt="Three-quarter overhead view showing the diagonal asymmetrical lacing sweep across the off-white ribbed mesh upper"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="bento-overlay">
+              <span class="bento-eyebrow">ASYMMETRICAL UPPER</span>
+              <h3>Diagonal Tension. Zero Pressure Points.</h3>
+              <p>Sun-bleached Ibiza limestone ribbed mesh framed by high-contrast Pop Art synthetic overlays.</p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-medium reveal">
+            <img
+              src="./offbeat_02_feature_detail.jpg"
+              alt="Low-angle close-up of a runner mid-stride showing the cherry-red and black geometric traction outsole on Ibiza limestone"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="bento-overlay">
+              <span class="bento-eyebrow">COASTAL TRACTION</span>
+              <h3>Built for Ibiza 2031 Surfaces</h3>
+              <p>Cherry-red and carbon rubber lugs engineered for slick limestone promenades, beach-club steps, and late-night coastal sprints.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CAMPAIGN MOTION REEL -->
+    <section class="section-dark-solid film-section" id="film-reel" aria-labelledby="film-title">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-accent">CAMPAIGN FILM · 12 SEC CUT</p>
+            <h2 id="film-title" class="section-title">OFFBEAT in motion.</h2>
+          </div>
+          <p class="section-sub">
+            Four cuts. Sun-drenched Mediterranean daylight. Watch the left-hand quick-clasp, mid-stride outsole grip, and faceted gold-chrome silhouette come alive.
+          </p>
+        </div>
+
+        <div class="cinema-player reveal" id="cinema-player">
+          <div class="cinema-viewport">
+            <div class="cinema-slide is-active" data-slide="0">
+              <img src="./offbeat_detail_01_lacing_macro.jpg" alt="Scene 01: Left-hand lacing quick-clasp" loading="lazy">
+              <div class="cinema-caption">
+                <span>SCENE 01 / 04</span>
+                <strong>One-pull left-lateral clasp lock</strong>
+              </div>
+            </div>
+            <div class="cinema-slide" data-slide="1">
+              <img src="./offbeat_02_feature_detail.jpg" alt="Scene 02: Mid-stride Ibiza limestone grip" loading="lazy">
+              <div class="cinema-caption">
+                <span>SCENE 02 / 04</span>
+                <strong>High-stack propulsion &amp; coastal traction</strong>
+              </div>
+            </div>
+            <div class="cinema-slide" data-slide="2">
+              <img src="./offbeat_detail_02_heel_midsole_macro.jpg" alt="Scene 03: Faceted gold-chrome heel armor" loading="lazy">
+              <div class="cinema-caption">
+                <span>SCENE 03 / 04</span>
+                <strong>Faceted gold armor &amp; disco-mirror midsole</strong>
+              </div>
+            </div>
+            <div class="cinema-slide" data-slide="3">
+              <img src="./offbeat_03_running_scene.jpg" alt="Scene 04: Running across Ibiza 2031" loading="lazy">
+              <div class="cinema-caption">
+                <span>SCENE 04 / 04</span>
+                <strong>Ibiza · 2031 — The extraordinary has a left side</strong>
+              </div>
+            </div>
+
+            <div class="cinema-progress-bar" aria-hidden="true">
+              <div class="cinema-progress-fill" id="cinema-progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="cinema-controls">
+            <button type="button" class="btn btn-outline-light btn-sm" id="cinema-toggle">
+              Pause Reel
+            </button>
+            <div class="cinema-chapters" role="tablist" aria-label="Campaign reel scenes">
+              <button type="button" class="chapter-btn is-active" data-goto-slide="0">01 Clasp</button>
+              <button type="button" class="chapter-btn" data-goto-slide="1">02 Stride</button>
+              <button type="button" class="chapter-btn" data-goto-slide="2">03 Armor</button>
+              <button type="button" class="chapter-btn" data-goto-slide="3">04 Ibiza</button>
+            </div>
+            <span class="cinema-timecode" id="cinema-timecode">00:01 / 00:12</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. FULL-BLEED IBIZA 2031 RUNNING SCENE -->
+    <section class="ibiza-scene" id="ibiza-scene" aria-labelledby="ibiza-title">
+      <div class="ibiza-media">
+        <img
+          src="./offbeat_03_running_scene.jpg"
+          alt="Full-body editorial shot of a runner wearing New Balance OFFBEAT striding across a sunlit white Ibiza 2031 coastal architectural plaza"
+          loading="lazy"
+          decoding="async"
+        >
+        <div class="ibiza-gradient" aria-hidden="true"></div>
+      </div>
+
+      <div class="container ibiza-content reveal">
+        <p class="eyebrow eyebrow-light">IBIZA · 2031 · FULL LOOK</p>
+        <h2 id="ibiza-title" class="ibiza-title">
+          From sunrise limestone<br>to after-hours funk.
+        </h2>
+        <p class="ibiza-copy">
+          Designed for the island where heroic endurance meets unapologetic irreverence. Breathable sun-bleached mesh, disco-mirror stability, and a silhouette that refuses to blend into a five-colourway future.
+        </p>
+        <div class="ibiza-tags">
+          <span>Limestone Promenades</span>
+          <span>Coastal Steps</span>
+          <span>Sunset Sprints</span>
+          <span>Left-Hand Precision</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. NEW BALANCE TECHNICAL SPECS & QUICK RESERVE -->
+    <section class="section-light specs-section" id="specs" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="specs-grid">
+          <div class="specs-table-wrap reveal">
+            <p class="eyebrow">NEW BALANCE TECHNICAL SHEET</p>
+            <h2 id="specs-title" class="section-title">Precision specs.<br>Zero right-handed bias.</h2>
+
+            <dl class="nb-spec-list">
+              <div class="spec-row">
+                <dt>Model</dt>
+                <dd>New Balance OFFBEAT · Ibiza 2031 Concept</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Hero System</dt>
+                <dd>Inverted Asymmetrical Lacing + Lateral Gold-Chrome Clasp</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Upper</dt>
+                <dd>Sun-Bleached Ribbed Technical Mesh &amp; Pop-Art Synthetic Overlays</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Heel Counter</dt>
+                <dd>Faceted Gold-Chrome Sculpted Armor + Crimson Pull Loop</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Midsole</dt>
+                <dd>FuelCell 2031 High-Stack Foam + Acid-Yellow Wedge + Disco Stabilizer</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Outsole</dt>
+                <dd>Cherry-Red &amp; Carbon Multi-Surface Coastal Traction Rubber</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Weight / Drop</dt>
+                <dd>268 g (EU 42) · 8 mm Heel-to-Toe Offset</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Edition</dt>
+                <dd>Limited Launch Drop — 1,906 Numbered Pairs</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="buy-card reveal" aria-label="Quick reserve panel">
+            <div class="buy-card-head">
+              <span class="buy-badge">FIRST DROP · AVAILABLE NOW</span>
+              <span class="buy-stock">412 / 1,906 Remaining</span>
+            </div>
+            <img
+              src="./offbeat_01_product_profile.jpg"
+              alt="New Balance OFFBEAT side profile"
+              class="buy-card-img"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="buy-card-title">
+              <div>
+                <h3>New Balance OFFBEAT</h3>
+                <p>Limestone / Hot Magenta / Gold Chrome</p>
+              </div>
+              <strong class="buy-price">€240</strong>
+            </div>
+
+            <div class="size-selector-block">
+              <div class="size-head">
+                <span>Select Size (EU)</span>
+                <span class="size-fit-note">True to size · Left-hand ergonomic</span>
+              </div>
+              <div class="size-grid" role="radiogroup" aria-label="Shoe size in EU">
+                <button type="button" class="size-btn" data-size="37">37</button>
+                <button type="button" class="size-btn" data-size="38">38</button>
+                <button type="button" class="size-btn" data-size="39">39</button>
+                <button type="button" class="size-btn" data-size="40">40</button>
+                <button type="button" class="size-btn" data-size="41">41</button>
+                <button type="button" class="size-btn is-selected" data-size="42">42</button>
+                <button type="button" class="size-btn" data-size="43">43</button>
+                <button type="button" class="size-btn" data-size="44">44</button>
+                <button type="button" class="size-btn" data-size="45">45</button>
+                <button type="button" class="size-btn" data-size="46">46</button>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-lg btn-full" data-open-reserve>
+              Reserve Pair — €240
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="buy-footnote">
+              Free Ibiza &amp; EU Express Delivery · Numbered Collector's Box · 30-Day Trial Run
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">NEW BALANCE <span>OFFBEAT</span></div>
+        <p>The extraordinary has a left side. Conceptual Footwear Project — Expressive Runner 2031 · MaDE Elisava.</p>
+      </div>
+      <div class="footer-meta">
+        <span>IBIZA · 2031</span>
+        <span>SARCASTIC × POP ART × EPIC × FUNK</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE RESERVE / PRE-ORDER DIALOG -->
+  <dialog class="reserve-dialog" id="reserve-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow eyebrow-red">IBIZA 2031 · FIRST DROP</p>
+          <h2 id="dialog-title">Reserve New Balance OFFBEAT</h2>
+        </div>
+        <button type="button" class="dialog-close" id="dialog-close" aria-label="Close reservation dialog">✕</button>
+      </div>
+
+      <form id="reserve-form" class="dialog-form">
+        <div class="dialog-product-summary">
+          <img src="./offbeat_01_product_profile.jpg" alt="New Balance OFFBEAT preview">
+          <div>
+            <strong>NB OFFBEAT — Ibiza 2031</strong>
+            <span>Limestone / Hot Magenta / Gold Chrome</span>
+            <span class="summary-size">Size: EU <strong id="modal-size-display">42</strong> · €240</span>
+          </div>
+        </div>
+
+        <fieldset class="hand-fieldset">
+          <legend>Handedness Check (Sarcastic Compliance)</legend>
+          <div class="hand-options">
+            <label class="hand-pill">
+              <input type="radio" name="handedness" value="left" checked>
+              <span>Left-Handed (Finally)</span>
+            </label>
+            <label class="hand-pill">
+              <input type="radio" name="handedness" value="right">
+              <span>Right-Handed (Rebel Ally)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="reserve-email">Email for Drop Access</label>
+          <input type="email" id="reserve-email" name="email" required placeholder="runner@ibiza2031.com" autocomplete="email">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-full">
+          Confirm Reservation — €240
+        </button>
+      </form>
+
+      <div class="dialog-success" id="dialog-success" hidden>
+        <div class="success-badge">PAIR #0413 / 1,906 RESERVED</div>
+        <h3>Welcome to the left side.</h3>
+        <p id="success-message">Your New Balance OFFBEAT reservation is locked. Get ready for Ibiza 2031.</p>
+        <button type="button" class="btn btn-outline-dark btn-full" id="success-done-btn">
+          Back to Launch Page
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
