@@ -522,55 +522,24 @@
     });
   });
 
-  // Cinema Reel
-  const cinemaPlayer = document.getElementById('cinema-player');
-  const cinemaSlides = Array.from(document.querySelectorAll('.cinema-slide'));
-  const chapterBtns = Array.from(document.querySelectorAll('.chapter-btn'));
-  const cinemaToggle = document.getElementById('cinema-toggle');
-  const cinemaProgress = document.getElementById('cinema-progress-fill');
-  const cinemaTimecode = document.getElementById('cinema-timecode');
-
-  if (cinemaPlayer && cinemaSlides.length) {
-    const SLIDE_MS = 3000;
-    const TOTAL_MS = SLIDE_MS * cinemaSlides.length;
-    let playing = !prefersReducedMotion;
-    let elapsed = 0;
-    let last = performance.now();
-
-    const syncCinema = () => {
-      const idx = Math.floor(elapsed / SLIDE_MS) % cinemaSlides.length;
-      cinemaSlides.forEach((s, i) => s.classList.toggle('is-active', i === idx));
-      chapterBtns.forEach((b, i) => b.classList.toggle('is-active', i === idx));
-      if (cinemaProgress) cinemaProgress.style.width = `${(elapsed / TOTAL_MS) * 100}%`;
-      if (cinemaTimecode) {
-        cinemaTimecode.textContent = `00:${String(Math.floor(elapsed / 1000) + 1).padStart(2, '0')} / 00:${String(TOTAL_MS / 1000).padStart(2, '0')}`;
+  // Official Campaign Video Play Overlay
+  const campaignVideo = document.getElementById('campaign-video');
+  const videoPlayOverlay = document.getElementById('video-play-overlay');
+  if (campaignVideo && videoPlayOverlay) {
+    videoPlayOverlay.addEventListener('click', () => {
+      campaignVideo.play().catch(() => {});
+    });
+    campaignVideo.addEventListener('play', () => {
+      videoPlayOverlay.classList.add('is-hidden');
+    });
+    campaignVideo.addEventListener('pause', () => {
+      if (campaignVideo.currentTime === 0 || campaignVideo.ended) {
+        videoPlayOverlay.classList.remove('is-hidden');
       }
-    };
-
-    const tick = (now) => {
-      const dt = now - last;
-      last = now;
-      if (playing) {
-        elapsed = (elapsed + dt) % TOTAL_MS;
-        syncCinema();
-      }
-      requestAnimationFrame(tick);
-    };
-
-    if (cinemaToggle) {
-      cinemaToggle.textContent = playing ? 'Pause Reel' : 'Play Reel';
-      cinemaToggle.addEventListener('click', () => {
-        playing = !playing;
-        cinemaPlayer.classList.toggle('is-paused', !playing);
-        cinemaToggle.textContent = playing ? 'Pause Reel' : 'Play Reel';
-      });
-    }
-    chapterBtns.forEach((b) => b.addEventListener('click', () => {
-      elapsed = Number(b.dataset.gotoSlide) * SLIDE_MS;
-      syncCinema();
-    }));
-    syncCinema();
-    requestAnimationFrame(tick);
+    });
+    campaignVideo.addEventListener('ended', () => {
+      videoPlayOverlay.classList.remove('is-hidden');
+    });
   }
 
   // Size Selector & Reserve Dialog
